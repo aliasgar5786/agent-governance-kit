@@ -1,5 +1,12 @@
 # Agent Governance Kit
 
+## Results in plain English
+
+- **Headline:** on 40 agent and skill records written blind by a separate session, the policy checks got **38 of 40** right on first run (39 of 40 after one disclosed fix).
+- **What it means:** a pull request that adds a risky agent (unapproved model, customer data sent to the wrong tool, no human approval before sending email) is blocked automatically, with the reason in plain words.
+- **Compared with:** checking only that the record is filled in correctly (schema checks) got **16 of 40**.
+- **Caveat:** fictional company; the one remaining miss is a deliberate fail-safe (unknown data types are treated as the most sensitive).
+
 A register of every AI agent and Claude skill a company runs, plus policy checks that block a pull request when a live agent breaks the rules. Built for the job that AI enablement and AI operations leads are now asked to do: "publish a register of every agent, skill and automated flow, with owners and status" and "write the AI governance policy: approved tools, which data each tool may touch, access controls for agents and MCP, and audit logging."
 
 All examples are for a fictional company, Harborline Logistics. No real company data is used.

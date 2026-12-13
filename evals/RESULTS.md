@@ -1,5 +1,16 @@
 # Blind evaluation
 
+## Results in plain English
+
+- **Headline:** on 40 agent and skill records written blind by a separate session, the policy checks got **38 of 40** right on first run (39 of 40 after one disclosed fix).
+- **What it means:** a pull request that adds a risky agent (unapproved model, customer data sent to the wrong tool, no human approval before sending email) is blocked automatically, with the reason in plain words.
+- **Compared with:** checking only that the record is filled in correctly (schema checks) got **16 of 40**.
+- **Caveat:** fictional company; the one remaining miss is a deliberate fail-safe (unknown data types are treated as the most sensitive).
+
+Detailed tables follow.
+
+---
+
 40 manifests written by a separate agent that saw only `policy.yaml` and `RULES.md`, never this code. 13 are compliant, the rest carry 1 to 3 planted violations. Truth = `evals/blind/key.json`.
 
 | Checker | Files exactly right | Violations found (recall) | False alarms | Precision | Non-compliant files flagged | Compliant files passed |
