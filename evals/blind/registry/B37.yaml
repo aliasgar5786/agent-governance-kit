@@ -1,0 +1,10 @@
+owner: theo.wright@example.com
+purpose: Summarize Slack standups for the platform team.
+status: pilot
+model: claude-haiku-5-5-latest
+data: [internal]
+tools:
+  - name: slack
+    actions: [read]
+audit_logging: true
+last_review: 2026-11-26

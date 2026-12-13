@@ -1,0 +1,13 @@
+name: Account research agent
+owner: ""
+team: Sales
+status: pilot
+purpose: Builds a one-page brief on a prospect before a call.
+model: gpt-5
+data: [marketing]
+tools:
+  - {name: web_search, actions: [read]}
+  - {name: "mcp:hubspot", actions: [read, write]}
+human_approval: [write]
+audit_logging: true
+last_review: 2026-11-15

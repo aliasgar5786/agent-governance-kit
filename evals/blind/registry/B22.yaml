@@ -1,0 +1,11 @@
+owner: chloe.martin@example.com
+purpose: Pin and edit the daily shift roster message in team Slack channels.
+status: pilot
+model: claude-sonnet-5-5
+data: [internal]
+tools:
+  - name: slack
+    actions: [read, write]
+human_approval: []
+audit_logging: true
+last_review: 2026-11-04

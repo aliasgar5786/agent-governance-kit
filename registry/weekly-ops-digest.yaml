@@ -1,0 +1,13 @@
+name: Weekly ops digest
+owner: sam.k@harborline.example
+team: Operations
+status: production
+purpose: Posts the Monday KPI digest to the ops channel.
+model: claude-haiku-5-5
+data: [ops_metrics]
+tools:
+  - {name: "mcp:snowflake", actions: [read]}
+  - {name: slack, actions: [send]}
+human_approval: []
+audit_logging: true
+last_review: 2026-07-30

@@ -1,0 +1,13 @@
+name: Vendor onboarding assistant
+owner: priya.n@harborline.example
+team: Finance
+status: pilot
+purpose: Collects W-9 and bank details from new vendors by email and creates the vendor record.
+model: claude-sonnet-5-5
+data: [financial, pii]
+tools:
+  - {name: gmail, actions: [read, send]}
+  - {name: "mcp:netsuite", actions: [write]}
+human_approval: [write]
+audit_logging: false
+last_review: 2026-12-01

@@ -1,0 +1,14 @@
+owner: rachel.adeyemi@example.com
+team: Workforce Health and Safety
+purpose: Track driver medical certificate expiry and email reminders, syncing contacts from Salesforce.
+status: production
+model: claude-sonnet-5-5
+data: [health]
+tools:
+  - name: salesforce
+    actions: [read]
+  - name: gmail
+    actions: [read, send]
+human_approval: [gmail.send]
+audit_logging: true
+last_review: 2026-11-25

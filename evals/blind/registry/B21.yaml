@@ -1,0 +1,10 @@
+owner: samuel.osei@example.com
+purpose: Answer HR policy questions from the internal handbook on Google Drive.
+status: production
+model: claude-haiku-5-5
+data: [internal]
+tools:
+  - name: google_drive
+    actions: [read]
+audit_logging: true
+last_review: "Oct 3, 2026"

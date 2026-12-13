@@ -1,0 +1,6 @@
+{owner: farah.qureshi@example.com, status: production, model: claude-sonnet-5-5,
+ purpose: "Handle freight damage claims end to end in Zendesk.\nCollects claimant contact details, updates the ticket and emails the claimant the outcome after a claims adjuster approves.",
+ data: [pii, customer_contracts],
+ tools: [{name: "mcp:zendesk", actions: [read, write, send]}],
+ human_approval: ["mcp:zendesk.write", "mcp:zendesk.send"],
+ audit_logging: true, last_review: 2026-10-15, version: "2.4.1"}

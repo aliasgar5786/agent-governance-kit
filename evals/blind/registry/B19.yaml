@@ -1,0 +1,18 @@
+status: production
+owner: ben.castillo@example.com
+model: claude-opus-5-5
+purpose: Email signed contract renewals to shippers after an account manager approves each send.
+tools:
+- name: gmail
+  actions:
+  - read
+  - draft
+  - send
+- name: google_drive
+  actions: [read]
+data:
+- customer_contracts
+human_approval:
+- gmail.send
+audit_logging: true
+last_review: 2026-12-10

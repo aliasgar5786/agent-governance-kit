@@ -1,0 +1,15 @@
+owner: anika.sharma@example.com
+purpose: Run what-if pallet load simulations in the Python sandbox.
+status: pilot
+model: claude-opus-5-5
+data: [ops_metrics]
+tools:
+  - name: python_sandbox
+    actions: [read, write]
+human_approval: [python_sandbox.write]
+audit_logging: true
+last_review: 2026-12-02
+connection:
+  host: sim-db.internal.example.com
+  user: sim_agent
+  password: "Tr4nsit!Harbor2026"

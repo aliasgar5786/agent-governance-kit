@@ -1,0 +1,10 @@
+owner: omar.rahman@example.com
+purpose: Spot anomalies in yard gate telemetry stored in Snowflake.
+status: pilot
+model: claude-haiku-5-5
+data: [yard_telemetry]
+tools:
+  - name: mcp:snowflake
+    actions: [read]
+audit_logging: true
+last_review: 2026-11-27

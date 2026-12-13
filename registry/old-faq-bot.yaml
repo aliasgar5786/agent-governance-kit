@@ -1,0 +1,10 @@
+name: Website FAQ bot (v1)
+owner: web@harborline.example
+team: Marketing
+status: retired
+purpose: Answered FAQ on the old website. Replaced by the support drafter.
+model: claude-2
+data: [marketing]
+tools:
+  - {name: web_widget, actions: [send]}
+last_review: 2025-03-01

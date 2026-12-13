@@ -1,0 +1,10 @@
+owner: "felix.braun@example.com"
+purpose: "Classify freight claim photos and route them to the claims queue."
+status: "pilot"
+model: "claude-3-opus"
+data: ["customer_contracts"]
+tools:
+  - name: "google_drive"
+    actions: ["read"]
+audit_logging: true
+last_review: "2026-06-30"

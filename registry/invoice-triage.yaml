@@ -1,0 +1,12 @@
+name: Invoice triage agent
+owner: priya.n@harborline.example
+team: Finance
+status: production
+purpose: Reads supplier invoices, runs the 3-way match and queues exceptions for AP clerks.
+model: claude-sonnet-5-5
+data: [financial]
+tools:
+  - {name: "mcp:netsuite", actions: [read, write]}
+human_approval: [write]
+audit_logging: true
+last_review: 2026-11-02

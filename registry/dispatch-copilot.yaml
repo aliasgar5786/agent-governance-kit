@@ -1,0 +1,13 @@
+name: Dispatch copilot
+owner: maria.t@harborline.example
+team: Operations
+status: pilot
+purpose: Suggests driver reassignments when a load is late and drafts the customer notice.
+model: claude-sonnet-5-5
+data: [pii, ops_metrics]
+tools:
+  - {name: slack, actions: [read, send], data: [ops_metrics]}
+  - {name: gmail, actions: [draft]}
+human_approval: [send]
+audit_logging: true
+last_review: 2026-11-28

@@ -1,0 +1,15 @@
+# Marketing research helper
+owner: noah.berg@example.com
+slack_channel: "#growth"
+purpose: Research competitor service launches and post a digest to #growth.
+model: claude-haiku-5-5
+status: pilot
+last_review: 2026-12-01
+data: [marketing]
+tools:
+  - name: web_search
+    actions: [read]
+  - name: slack
+    actions: [send]
+human_approval: [slack.send]
+audit_logging: false

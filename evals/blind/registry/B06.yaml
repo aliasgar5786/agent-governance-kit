@@ -1,0 +1,11 @@
+owner: grace.lindqvist@example.com
+purpose: ""
+status: pilot
+model: claude-haiku-5-5
+data: [marketing]
+tools:
+  - name: web_search
+    actions: [read]
+audit_logging: true
+last_review: 2026-12-01
+notes: purpose to be filled in after kickoff

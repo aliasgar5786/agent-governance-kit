@@ -1,0 +1,18 @@
+# Vendor payments assistant. web_search only ever sees public market data.
+owner: hannah.cole@example.com
+team: Accounts Payable
+purpose: |
+  Look up fuel surcharge benchmarks on the web and post approved
+  vendor payment adjustments into NetSuite.
+status: production
+model: claude-sonnet-5-5
+data: [financial, marketing]
+tools:
+  - name: web_search
+    actions: [read]
+    data: [marketing]
+  - name: mcp:netsuite
+    actions: [read, write]
+human_approval: [mcp:netsuite.write]
+audit_logging: true
+last_review: 2026-11-30

@@ -1,0 +1,15 @@
+# Data listed by class rather than type, which the policy allows
+owner: zoe.hartmann@example.com
+purpose: Draft social posts about new routes and share them in #marketing for review.
+status: pilot
+model: claude-haiku-5-5
+data: [internal, public]
+tools:
+  - name: slack
+    actions: [read, send]
+  - name: web_search
+    actions: [read]
+    data: [public]
+human_approval: [slack.send]
+audit_logging: false
+last_review: 2026-11-18

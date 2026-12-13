@@ -1,0 +1,19 @@
+# Copy to .github/workflows/ in the repo that holds your agent registry.
+# Every pull request that adds or changes an agent manifest or a skill is checked against policy.yaml;
+# a live agent that breaks policy blocks the merge, and the register is rebuilt on main.
+name: ai-governance
+on:
+  pull_request:
+    paths: ["registry/**", "skills/**", "policy.yaml"]
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install govkit   # or: pip install git+https://github.com/aliasgar5786/agent-governance-kit
+      - run: python -m govkit check --as-of today
+      - run: python -m govkit register --as-of today

@@ -1,0 +1,13 @@
+owner: jun.takahashi@example.com
+purpose: Answer warehouse staff questions about shift metrics in Slack.
+status: pilot
+model: gpt-4o
+data: [ops_metrics]
+tools:
+  - name: slack
+    actions: [read]
+  - name: mcp:snowflake
+    actions: [read]
+audit_logging: false
+last_review: 2026-11-02
+team: Warehouse Systems

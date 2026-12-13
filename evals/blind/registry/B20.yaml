@@ -1,0 +1,10 @@
+owner: ivy.chen@example.com
+purpose: Watch #carrier-alerts and summarize incidents for the on-call lead.
+status: pilot
+model: claude-haiku-5-5
+data: []
+tools:
+  - name: slack
+    actions: [read]
+audit_logging: true
+last_review: 2026-11-29

@@ -1,0 +1,10 @@
+owner: helen.park@example.com
+purpose: Weekly fleet utilization report from Snowflake.
+status: production
+model: claude-haiku-5-5
+data: [ops_metrics]
+tools:
+  - name: mcp:snowflake
+    actions: [read]
+audit_logging: true
+last_review: 2026-01-15

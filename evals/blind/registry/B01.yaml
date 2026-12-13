@@ -1,0 +1,16 @@
+# Daily ops digest for the dispatch floor
+owner: priya.nair@example.com
+team: Network Operations
+purpose: Summarize overnight ops metrics from Snowflake and post a morning digest to #ops-daily.
+status: production
+model: claude-sonnet-5-5
+data: [ops_metrics]
+tools:
+  - name: mcp:snowflake
+    actions: [read]
+  - name: slack
+    actions: [read, send]
+human_approval: [slack.send]
+audit_logging: true
+last_review: 2026-11-20
+slack_channel: "#ops-daily"

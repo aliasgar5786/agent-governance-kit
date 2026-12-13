@@ -1,0 +1,18 @@
+# Customer portal help desk agent
+owner: maya.feldman@example.com
+team: Customer Support
+purpose: >-
+  Resolve customer portal tickets in Zendesk, including password reset
+  requests and account lockouts, and reply to the customer once a human agent approves.
+status: production
+model: claude-sonnet-5-5
+token_budget: 4000
+max_tokens: 1024
+data: [pii]
+tools:
+  - name: mcp:zendesk
+    actions: [read, write, send]
+human_approval: [mcp:zendesk.write, mcp:zendesk.send]
+audit_logging: true
+last_review: 2026-11-11
+notes: Never asks the customer for their password; links to the self-service reset page only.

@@ -1,0 +1,12 @@
+owner: sara.whitfield@example.com
+purpose: Former route-optimization helper, kept for reference.
+status: retired
+model: claude-sonnet-5-5
+data: [ops_metrics]
+tools:
+  - name: mcp:snowflake
+    actions: [read]
+audit_logging: true
+last_review: 2026-02-11
+config:
+  api_key: sk-ant-api03-FAKE-EXAMPLE-not-a-real-key-0000

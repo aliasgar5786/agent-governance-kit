@@ -1,0 +1,12 @@
+version: 3
+status: production
+model: claude-sonnet-5-5
+owner: elena.vasquez@example.com
+purpose: Send rate-change notices to shippers based on their contract terms.
+data: [customer_contracts]
+tools:
+  - {name: gmail, actions: [read, send]}
+  - {name: google_drive, actions: [read]}
+human_approval: []
+audit_logging: true
+last_review: 2026-09-13   # last quarterly review

@@ -1,0 +1,12 @@
+owner: julia.novak@example.com
+purpose: Clean up stale carrier onboarding emails and link them to Jira tickets.
+status: pilot
+model: claude-sonnet-5-5
+data: [customer_contracts]
+tools:
+  - name: mcp:jira
+    actions: [read]
+  - name: gmail
+    actions: [read, delete]
+audit_logging: true
+last_review: 2026-11-12

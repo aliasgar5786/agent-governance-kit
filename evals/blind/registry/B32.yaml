@@ -1,0 +1,11 @@
+# Still in development, not live yet
+owner: wendy.ito@example.com
+purpose: Experiment with auto-filing signed rate confirmations into Drive folders.
+status: development
+model: claude-sonnet-5-5
+data: [customer_contracts]
+tools:
+  - name: google_drive
+    actions: [read, write]
+audit_logging: false
+last_review: 2026-05-20

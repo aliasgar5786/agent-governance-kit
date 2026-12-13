@@ -1,0 +1,13 @@
+owner: victor.lindgren@example.com
+team: Network Planning
+purpose: Compare our lane on-time rates with published industry benchmarks.
+status: pilot
+model: claude-sonnet-5-5
+data: [ops_metrics]
+tools:
+  - name: web_search
+    actions: [read]
+  - name: mcp:snowflake
+    actions: [read]
+audit_logging: true
+last_review: 2026-10-30

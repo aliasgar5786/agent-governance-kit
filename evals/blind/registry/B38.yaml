@@ -1,0 +1,12 @@
+owner: yasmin.aziz@example.com
+purpose: Read the dock scheduling spreadsheet and flag double-booked doors.
+status: production
+model: claude-sonnet-5-5
+data: [ops_metrics]
+tools:
+  - name: google_sheets
+    actions: [read]
+  - name: slack
+    actions: [read]
+audit_logging: true
+last_review: 2026-10-24

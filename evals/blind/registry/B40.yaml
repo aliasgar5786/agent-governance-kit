@@ -1,0 +1,13 @@
+owner: clara.jensen@example.com
+team: Treasury
+cost_center: FIN-310
+purpose: Prepare and post month-end accrual journal entries in NetSuite for controller approval.
+status: production
+model: claude-opus-5-5
+data: [financial]
+tools:
+  - name: mcp:netsuite
+    actions: [read, write]
+human_approval: [mcp:netsuite.write]
+audit_logging: true
+last_review: 2026-10-02

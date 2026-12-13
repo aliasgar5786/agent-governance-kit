@@ -1,0 +1,29 @@
+# Harborline Logistics AI policy, expressed as checks. Owned by the AI governance lead; changes go through review.
+as_of: 2026-12-13          # the date reviews are measured against (CI sets this to today)
+review_every_days: 90      # every production or pilot agent is re-reviewed at least this often
+approved_models: [claude-sonnet-5-5, claude-haiku-5-5, claude-opus-5-5]
+
+# data classes, lowest to highest sensitivity
+data_classes: [public, internal, confidential, restricted]
+# which named data types fall in which class (manifests may use either)
+data_types:
+  pii: restricted
+  financial: restricted
+  health: restricted
+  customer_contracts: confidential
+  ops_metrics: internal
+  marketing: public
+
+# approved tools and MCP servers: the highest data class each is cleared for, and the actions it may take
+tools:
+  gmail:            {max_class: confidential, actions: [read, draft, send]}
+  google_drive:     {max_class: confidential, actions: [read, write]}
+  slack:            {max_class: internal,     actions: [read, send]}
+  mcp:netsuite:     {max_class: restricted,   actions: [read, write]}
+  mcp:zendesk:      {max_class: restricted,   actions: [read, write, send]}
+  mcp:snowflake:    {max_class: restricted,   actions: [read]}
+  web_search:       {max_class: public,       actions: [read]}
+  python_sandbox:   {max_class: confidential, actions: [read, write]}
+
+# actions that change the outside world must be approved by a person before they run
+gated_actions: [write, send]

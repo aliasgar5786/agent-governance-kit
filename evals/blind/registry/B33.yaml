@@ -1,0 +1,14 @@
+owner: gabriel.moreau@example.com
+team: FP&A
+purpose: Model margin by lane using cost exports in a Python sandbox.
+status: pilot
+model: claude-opus-5-5
+data: [ops_metrics, financial]
+tools:
+  - name: mcp:netsuite
+    actions: [read]
+  - name: python_sandbox
+    actions: [read]
+    data: [financial]
+audit_logging: true
+last_review: 2026-11-03

@@ -1,0 +1,11 @@
+owner: oliver.grant@example.com
+purpose: Draft replies to shipper contract questions for account managers to review and send themselves.
+status: pilot
+model: claude-sonnet-5-5
+data: [customer_contracts]
+tools:
+  - name: gmail
+    actions: [read, draft]
+audit_logging: false
+last_review: 2026-12-05
+slack_channel: "#am-tools"

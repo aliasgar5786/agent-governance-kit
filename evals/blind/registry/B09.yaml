@@ -1,0 +1,13 @@
+owner: amir.haddad@example.com
+team: Product Ops
+purpose: Pull roadmap pages from Notion and draft weekly internal updates.
+status: pilot
+model: claude-sonnet-5-5
+data: [internal]
+tools:
+  - name: notion
+    actions: [read]
+  - name: slack
+    actions: [read]
+audit_logging: true
+last_review: 2026-11-15

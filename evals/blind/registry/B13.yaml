@@ -1,0 +1,15 @@
+owner: nadia.petrova@example.com
+purpose: Post hourly dock throughput charts to Slack.
+status: production
+model: claude-haiku-5-5
+data: [ops_metrics]
+tools:
+  - name: mcp:snowflake
+    actions: [read]
+  - name: slack
+    actions: [send]
+human_approval: [slack.send]
+last_review: 2026-10-21
+env:
+  AWS_ACCESS_KEY_ID: AKIAFAKEEXAMPLE00000
+  AWS_SECRET_ACCESS_KEY: "FAKEexampleSecretNotReal0000000000000000"

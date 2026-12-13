@@ -1,0 +1,13 @@
+owner: diego.santos@example.com
+purpose: Prepare customs paperwork in Drive and email brokers the finished packet.
+status: pilot
+model: claude-sonnet-5-5
+data: [customer_contracts]
+tools:
+  - name: google_drive
+    actions: [read, write]
+  - name: gmail
+    actions: [read, send]
+human_approval: [gmail.send]
+audit_logging: true
+last_review: 2026-11-21

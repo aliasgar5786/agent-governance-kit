@@ -1,0 +1,8 @@
+[project]
+name = "govkit"
+version = "0.2.0"
+description = "AI agent and skill registry with governance policy checks that run in CI"
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6"]
+[tool.setuptools]
+packages = ["govkit"]

@@ -1,0 +1,12 @@
+name: Support reply drafter
+owner: dev.r@harborline.example
+team: Customer Support
+status: production
+purpose: Drafts replies to customer tickets for an agent to edit and send.
+model: claude-haiku-5-5
+data: [pii, customer_contracts]
+tools:
+  - {name: "mcp:zendesk", actions: [read, write]}
+human_approval: [write]
+audit_logging: true
+last_review: 2026-10-20

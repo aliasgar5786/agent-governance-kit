@@ -1,0 +1,13 @@
+team: Yard Management
+purpose: Summarize trailer dwell times per yard for the weekly ops review.
+status: pilot
+model: claude-haiku-5-5
+data: [ops_metrics]
+tools:
+  - name: mcp:snowflake
+    actions: [read]
+  - name: google_drive
+    actions: [read, write]
+human_approval: [google_drive.write]
+audit_logging: true
+last_review: 2026-10-19

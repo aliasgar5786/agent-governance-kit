@@ -1,0 +1,20 @@
+owner: "marcus.okafor@example.com"
+purpose: >
+  Triage inbound support tickets, tag them by lane and
+  ping the right carrier desk on Slack when a contract SLA is at risk.
+status: pilot
+model: claude-haiku-5-5
+cost_center: CS-204
+data:
+  - pii
+  - customer_contracts
+tools:
+  - name: mcp:zendesk
+    actions: [read, write]
+  - name: slack
+    actions: [send]
+human_approval:
+  - mcp:zendesk.write
+  - slack.send
+audit_logging: true
+last_review: 2026-10-28

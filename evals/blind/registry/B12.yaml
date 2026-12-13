@@ -1,0 +1,11 @@
+owner: kofi.mensah@example.com
+purpose: Match driver onboarding records against background check results in Zendesk.
+status: pilot
+model: claude-haiku-5-5
+data: [pii]
+tools:
+  - name: mcp:zendesk
+    actions: [read]
+audit_logging: false
+last_review: 2026-11-08
+team: Driver Success

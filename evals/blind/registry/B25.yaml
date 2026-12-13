@@ -1,0 +1,10 @@
+owner: leo.fischer@example.com
+purpose: Generate public blog summaries of quarterly sustainability results.
+status: production
+model: claude-sonnet-5-5
+data: [marketing]
+tools:
+  - name: web_search
+    actions: [read]
+audit_logging: false
+last_review: 2026-10-07

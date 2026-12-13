@@ -1,0 +1,8 @@
+owner: patrick.doyle@example.com
+purpose: Brainstorm names for the new cold-chain service line.
+status: pilot
+model: claude-sonnet-5
+data: [marketing]
+tools: []
+audit_logging: true
+last_review: 2026-12-08

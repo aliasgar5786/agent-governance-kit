@@ -1,0 +1,11 @@
+owner: isabel.reyes@example.com
+team: Payroll
+purpose: Update driver payroll records in NetSuite from approved timesheets.
+status: production
+model: claude-opus-5-5
+data: [pii, financial]
+tools:
+  - name: mcp:netsuite
+    actions: [read, write]
+human_approval: []
+last_review: 2026-11-16

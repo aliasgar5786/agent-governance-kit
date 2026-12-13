@@ -1,0 +1,13 @@
+# Legacy claims bot, replaced by B34 in Q2
+owner: dmitri.volkov@example.com
+purpose: Old claims intake assistant.
+status: retired
+model: gpt-4-turbo
+data: [pii, health]
+tools:
+  - name: slack
+    actions: [read, send, delete]
+  - name: legacy_ftp
+    actions: [read]
+audit_logging: false
+last_review: 2025-03-02

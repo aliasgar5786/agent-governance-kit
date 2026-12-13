@@ -1,0 +1,13 @@
+owner: lucia.romero@example.com
+purpose: Backfill missing delivery timestamps in the Snowflake ops tables.
+status: production
+model: claude-opus-5-5
+data: [ops_metrics]
+tools:
+  - name: mcp:snowflake
+    actions: [read, write]
+human_approval:
+  - mcp:snowflake.write
+audit_logging: true
+last_review: 2026-10-10
+cost_center: DATA-77

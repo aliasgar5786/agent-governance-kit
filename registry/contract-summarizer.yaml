@@ -1,0 +1,13 @@
+name: Contract summarizer
+owner: legal-ops@harborline.example
+team: Legal
+status: production
+purpose: Summarizes customer contracts into renewal terms for the account team.
+model: claude-opus-5-5
+data: [customer_contracts]
+tools:
+  - {name: google_drive, actions: [read]}
+human_approval: []
+audit_logging: true
+last_review: 2026-11-20
+notes: "temporary: api_key = sk-live-FAKE-example-0000"
